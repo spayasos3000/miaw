@@ -1,0 +1,6 @@
+<h2>GPS</h2>
+<button (click)="obtenerUbicacion()">Obtener ubicación</button>
+
+
+<p *ngIf="lat">Latitud: {{ lat }}</p>
+<p *ngIf="lon">Longitud: {{ lon }}</p>

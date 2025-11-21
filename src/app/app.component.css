@@ -1,0 +1,13 @@
+nav {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+button {
+padding: 10px;
+border: none;
+background: #333;
+color: white;
+cursor: pointer;
+border-radius: 5px;
+}
